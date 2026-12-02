@@ -1,127 +1,160 @@
 # 100 Days of System Design
-### From Fundamentals to Production-Ready Architecture
+### A Practical Engineering Journey — From Fundamentals to Scalable Architecture
 
-**Created and maintained by Harish Balachandran**
+**Author:** Harish Balachandran
 
-A hands-on engineering journey exploring how scalable, reliable, maintainable and distributed software systems are designed, developed and evaluated.
-
-This repository documents 100 days of structured learning, practical architecture exercises, engineering experiments and system design case studies.
-
-The objective is simple: move beyond theoretical knowledge and develop the ability to reason about, design and explain real-world software systems.
+[![GitHub](https://img.shields.io/badge/GitHub-Craziprogrammerharish-black?logo=github)](https://github.com/Craziprogrammerharish)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harish%20Balachandran-blue?logo=linkedin)](https://www.linkedin.com/in/harish-joy/)
+[![Challenge](https://img.shields.io/badge/Challenge-100%20Days-orange)](https://github.com/Craziprogrammerharish/100-days-of-system-design)
 
 ---
 
-## 👨‍💻 About the Author
+## About This Project
 
-**Harish Balachandran**  
-AI Engineer | Generative AI | Machine Learning | Python | Backend Engineering
+This repository represents my 100-day structured journey into **System Design, Software Architecture and Distributed Systems**.
 
-- GitHub: https://github.com/Craziprogrammerharish
-- LinkedIn: https://www.linkedin.com/in/harish-joy
-- Repository: https://github.com/Craziprogrammerharish/100-days-of-system-design
+The objective is to develop a deeper engineering understanding of how real-world applications are designed, built, scaled, monitored and maintained.
 
----
+Rather than limiting the journey to theoretical learning, I am focusing on practical architecture exercises, technical documentation, design decisions, implementation experiments and measurable improvements.
 
-## 🎯 Learning Objectives
+The repository will evolve throughout the challenge as I explore concepts and apply them to practical engineering problems.
 
-Develop practical understanding across:
+## Engineering Focus Areas
 
-| Domain | Focus Areas |
+| Domain | Topics |
 |---|---|
 | System Design Fundamentals | Requirements, constraints, trade-offs |
 | High-Level Design (HLD) | Architecture, components, communication |
 | Low-Level Design (LLD) | OOP, SOLID, design patterns |
 | Networking | HTTP, DNS, TCP/IP, load balancing |
 | Databases | SQL, NoSQL, indexing, replication |
-| Caching | Redis, cache strategies, invalidation |
+| Caching | Redis, caching strategies, invalidation |
 | Distributed Systems | Consistency, availability, fault tolerance |
 | Scalability | Horizontal scaling, partitioning, sharding |
-| Messaging | Kafka, queues, asynchronous processing |
+| Messaging Systems | Kafka, queues, asynchronous processing |
 | Reliability | Monitoring, observability, disaster recovery |
-| GenAI Architecture | RAG, vector databases, agents, LLM systems |
+| Cloud & DevOps | Docker, CI/CD, deployment |
+| GenAI Architecture | RAG, vector databases, LLMs, agentic systems |
 
-## 🛠️ Engineering Approach
+## My Learning Methodology
 
-Every topic follows a practical learning cycle:
+Every topic follows a practical engineering workflow:
 
-1. **Understand** – Learn the underlying concepts and engineering principles.
-2. **Analyze** – Identify requirements, constraints and bottlenecks.
-3. **Design** – Create architecture diagrams and component-level designs.
-4. **Implement** – Build small working prototypes wherever applicable.
-5. **Evaluate** – Examine performance, scalability, reliability and trade-offs.
-6. **Document** – Record decisions, experiments and key takeaways.
-7. **Review** – Practise explaining the design from an engineering and interview perspective.
+1. **Learn:** Understand concepts, fundamentals and engineering principles.
+2. **Analyze:** Identify functional requirements, constraints and bottlenecks.
+3. **Design:** Create architecture diagrams and component-level designs.
+4. **Implement:** Build practical prototypes and working examples.
+5. **Evaluate:** Examine performance, scalability, reliability and trade-offs.
+6. **Document:** Record architecture decisions, experiments and findings.
+7. **Review:** Practise technical explanations and system design interviews.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 100-days-of-system-design/
 │
 ├── README.md
+│
 ├── syllabus/
 │   └── 100-day-system-design-syllabus.pdf
 │
 ├── Day-01/
 │   ├── README.md
-│   ├── Day_01_What_Is_System_Design.pdf
-│   ├── System_Design_Day_01_Harish_B_10_of_10.pdf
 │   ├── notes.md
 │   ├── exercises.md
+│   ├── interview-questions.md
 │   └── diagrams/
 │
 ├── progress/
 │   └── progress-tracker.md
 │
 └── resources/
+    ├── README.md
+    ├── system-design/
+    ├── distributed-systems/
+    ├── databases/
+    ├── networking/
+    ├── scalability/
+    ├── cloud-and-devops/
+    └── genai-architecture/
 ```
 
-## 📈 Learning Progress
+## Learning Roadmap
+
+The challenge is organized around the following engineering areas:
+
+- **Phase 1:** System Design Fundamentals
+- **Phase 2:** Networking and Backend Architecture
+- **Phase 3:** Databases, Storage and Caching
+- **Phase 4:** High-Level Design
+- **Phase 5:** Low-Level Design and Design Patterns
+- **Phase 6:** Distributed Systems
+- **Phase 7:** Scalability, Reliability and Performance
+- **Phase 8:** Messaging, Event-Driven Architecture and Microservices
+- **Phase 9:** Cloud, DevOps and Production Architecture
+- **Phase 10:** GenAI and Modern AI System Architecture
+
+Refer to the [100-day syllabus](syllabus/100-day-system-design-syllabus.pdf) for the detailed learning plan.
+
+## Practical Engineering Deliverables
+
+Throughout this challenge, I aim to build and document:
+
+- Architecture diagrams and system workflows.
+- HLD and LLD case studies.
+- API contracts and database schemas.
+- Real-world system design exercises.
+- Small working implementations and prototypes.
+- Performance and scalability experiments.
+- Technical documentation and architecture decisions.
+- Interview-oriented design discussions.
+
+## Progress Tracker
 
 | Milestone | Status |
 |---|---|
-| 100-day syllabus | Completed |
+| Repository and learning roadmap | Completed |
 | Day 01 – What Is System Design? | Completed |
-| Practical architecture exercises | In progress |
+| Practical architecture exercises | Upcoming |
 | HLD and LLD case studies | Upcoming |
 | Distributed systems implementations | Upcoming |
 | GenAI architecture case studies | Upcoming |
 
-Progress will be updated as concepts are studied, exercises are completed and implementations are added.
+Track ongoing progress in [`progress/progress-tracker.md`](progress/progress-tracker.md).
 
-## 🧪 What This Repository Will Contain
+## Learning Resources
 
-- System architecture diagrams
-- Real-world engineering case studies
-- HLD and LLD design exercises
-- Database schema and API design
-- Scalability and performance considerations
-- Working prototypes and experiments
-- Technical documentation
-- Interview-oriented design discussions
+The `resources/` directory will contain curated references, official documentation, publicly accessible articles, technical videos and useful engineering tools.
 
-## 📌 Engineering Principles
+Resources will be organized by subject to make learning and revision easier.
 
-The focus is not on memorizing architecture diagrams.
+## Engineering Principles
 
-It is on understanding:
+The goal is not to memorize architecture diagrams or follow predefined solutions.
 
-- Why a particular architecture is chosen.
+It is to understand:
+
+- Why a particular architecture is selected.
 - What trade-offs are involved.
-- How systems behave under increasing load.
-- How failures are detected and handled.
-- How data consistency and availability are maintained.
-- How design decisions affect cost, performance and maintainability.
+- How systems behave under increasing workloads.
+- How failures are detected and recovered from.
+- How consistency, availability and reliability are maintained.
+- How engineering decisions affect performance, cost and maintainability.
 
-## 🤝 Connect
+## Connect With Me
 
-I welcome discussions, constructive feedback, suggestions and collaboration from software engineers, architects and developers interested in building scalable systems.
+**Harish Balachandran**
 
-**GitHub:** https://github.com/Craziprogrammerharish
+AI Engineer | Generative AI | Machine Learning | Python | Backend Engineering
 
-**LinkedIn:** https://www.linkedin.com/in/harish-joy
+- GitHub: https://github.com/Craziprogrammerharish
+- LinkedIn: https://www.linkedin.com/in/harish-joy
+- Project: https://github.com/Craziprogrammerharish/100-days-of-system-design
+
+Feedback, technical discussions and collaboration are welcome.
 
 ---
 
-*Learn continuously. Design thoughtfully. Build practically. Engineer reliably.*
+**Learn continuously. Design thoughtfully. Build practically. Engineer reliably.**
 
-**— Harish Balachandran**
+*100 Days of System Design — Harish Balachandran*
